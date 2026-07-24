@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goofy Coding | Python, Web Dev & GCSE Computer Science Tuition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Goofy<span>Coding</span> 🤪</a>
+            <a href="#book-trial" class="btn btn-secondary">Book Free Trial</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge">🇬🇧 UK Curriculum Aligned</span>
+                <h1>Making <span class="highlight">Computer Science</span> Simple, Fun & Stress-Free</h1>
+                <p>Is your child struggling with Computing? We break down Python, Web Development, and GCSE CS into fun, bite-sized lessons students actually look forward to.</p>
+                
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <strong>Practical Coding</strong>
+                        <span>Python & Web Dev</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Exam Success</strong>
+                        <span>GCSE CS Support</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-form-wrapper" id="book-trial">
+                <form name="trial-booking" method="POST" data-netlify="true" class="hero-form" id="bookingForm">
+                    <input type="hidden" name="form-name" value="trial-booking" />
+                    
+                    <h3>Book a FREE 45-Min Trial Class</h3>
+                    <p class="form-subtext">No credit card required. Experience interactive coding live!</p>
+
+                    <div class="input-group">
+                        <input type="text" name="parent_name" placeholder="Parent / Guardian Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="tel" name="phone" placeholder="Phone / WhatsApp Number" required>
+                    </div>
+                    <div class="input-group">
+                        <select name="course_interest" required>
+                            <option value="" disabled selected>Select Primary Focus</option>
+                            <option value="Python Fundamentals">Python Programming Fundamentals</option>
+                            <option value="Web Development">Website Development (HTML/CSS/JS)</option>
+                            <option value="GCSE OCR">GCSE Computer Science (OCR Spec)</option>
+                            <option value="GCSE AQA">GCSE Computer Science (AQA Spec)</option>
+                            <option value="GCSE Edexcel">GCSE Computer Science (Edexcel Spec)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Claim Free Trial Slot 🚀</button>
+                    <p class="form-note">🔒 100% Free • Certified Tutors • Small Groups or 1:1</p>
+                </form>
+
+                <div id="formSuccess" class="success-card" style="display: none;">
+                    🎉 <h3>You're on the list!</h3>
+                    <p>We've received your request. We'll send a WhatsApp/email within 24 hours to confirm your trial class time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURRICULUM PATHWAY -->
+    <section class="pathway">
+        <h2>Our Tailored Learning Tracks</h2>
+        <div class="card-grid">
+            
+            <div class="card">
+                <div class="card-tag tag-green">Beginner Friendly</div>
+                <h3>🐍 Python Made Easy</h3>
+                <p>Designed specifically for students who find school computing confusing. Learn logic, loops, and data structures by building fun games and interactive projects!</p>
+            </div>
+
+            <div class="card">
+                <div class="card-tag tag-blue">Web Creators</div>
+                <h3>🌐 Web Development</h3>
+                <p>Turn creative ideas into real websites. Students master HTML, CSS, and interactive JavaScript while building their very own online portfolio projects.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-tag tag-purple">Exam Preparation</div>
+                <h3>🎯 GCSE Exam Mastery</h3>
+                <p>Targeted exam prep for OCR, AQA & Edexcel. Demystify Paper 1 (Systems) & Paper 2 (Algorithms), trace tables, pseudocode, and past paper mark schemes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY GOOFY CODING WORKS -->
+    <section class="why-us">
+        <h2>Why UK Parents Choose Goofy Coding</h2>
+        <div class="why-grid">
+            <div class="why-item">
+                <div class="why-icon">💡</div>
+                <h4>Zero Jargon, Pure Logic</h4>
+                <p>We translate scary computer science concepts into silly, memorable real-life analogies students easily grasp.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">📝</div>
+                <h4>Exam-Board Aligned</h4>
+                <p>Our GCSE modules are strictly mapped to OCR, AQA, and Edexcel specs so students build confidence for Paper 1 & 2.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">🚀</div>
+                <h4>Project-Based Output</h4>
+                <p>Every student leaves class having written actual Python scripts or live-hosted web pages they can show off.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Goofy Coding UK. Tailored Computing Tuition & GCSE CS Support.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
